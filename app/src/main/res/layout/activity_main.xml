@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Sarlavha -->
+        <TextView
+            android:id="@+id/tvHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:accessibilityHeading="true"
+            android:contentDescription="Rasm va musiqadan video yasash ilovasi. Uch bosqichda video tayyorlang."
+            android:paddingBottom="16dp"
+            android:text="Rasm va Musiqadan Video"
+            android:textColor="#FFFFFF"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <!-- 1-BOSQICH: Rasm tanlash -->
+        <Button
+            android:id="@+id/btnPickImage"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:backgroundTint="#1E88E5"
+            android:contentDescription="1-qadam. Galereyadan rasm tanlash tugmasi"
+            android:text="1. Rasm tanlash"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvImageStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:accessibilityLiveRegion="polite"
+            android:paddingTop="8dp"
+            android:paddingBottom="12dp"
+            android:text="Rasm holati: Hali rasm tanlanmagan"
+            android:textColor="#E0E0E0"
+            android:textSize="16sp" />
+
+        <ImageView
+            android:id="@+id/ivPreview"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:layout_marginBottom="16dp"
+            android:background="#262626"
+            android:contentDescription="Tanlangan rasm ko'rinishi. Hali rasm yuklanmagan."
+            android:scaleType="fitCenter" />
+
+        <!-- 2-BOSQICH: Musiqa tanlash -->
+        <Button
+            android:id="@+id/btnPickAudio"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:backgroundTint="#43A047"
+            android:contentDescription="2-qadam. Qurilmadan musiqa yoki audio fayl tanlash tugmasi"
+            android:text="2. Musiqa tanlash"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvAudioStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:accessibilityLiveRegion="polite"
+            android:paddingTop="8dp"
+            android:paddingBottom="20dp"
+            android:text="Musiqa holati: Hali musiqa tanlanmagan"
+            android:textColor="#E0E0E0"
+            android:textSize="16sp" />
+
+        <!-- 3-BOSQICH: Video yaratish -->
+        <Button
+            android:id="@+id/btnCreateVideo"
+            android:layout_width="match_parent"
+            android:layout_height="68dp"
+            android:backgroundTint="#F57C00"
+            android:contentDescription="3-qadam. Tanlangan rasm va musiqani birlashtirib MP4 video yaratish tugmasi"
+            android:text="3. Video yaratish (MP4)"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="19sp"
+            android:textStyle="bold" />
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="24dp"
+            android:layout_marginTop="14dp"
+            android:contentDescription="Video tayyorlanish jarayoni ko'rsatkichi"
+            android:max="100"
+            android:progress="0"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:accessibilityLiveRegion="assertive"
+            android:paddingTop="12dp"
+            android:paddingBottom="16dp"
+            android:text="Holat: Rasm va musiqani tanlab, Video yaratish tugmasini bosing."
+            android:textColor="#FFD54F"
+            android:textSize="17sp" />
+
+        <!-- Tayyor videoni ulashish / saqlash tugmasi -->
+        <Button
+            android:id="@+id/btnShareVideo"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:backgroundTint="#8E24AA"
+            android:contentDescription="Tayyor bo'lgan videoni ulashish yoki saqlash tugmasi"
+            android:text="Tayyor videoni ulashish / saqlash"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+    </LinearLayout>
+</ScrollView>
